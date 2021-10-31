@@ -25,4 +25,4 @@ Welcome to the FTC-8673-Robotics-Team wiki!
 ***
 
 * Match 5: https://youtu.be/jq9x1K_R4zs  
-* [![claw works red relic](http://img.youtube.com/vi/jq9x1K_R4zs/0.jpg)](https://youtu.be/jq9x1K_R4zs "claw works red relic")
+* [![claw works red relic](http://img.youtube.com/vi/jq9x1K_R4zs/0.jpg)](https://youtu.be/jq9x1K_R4zs?t=51 "claw works red relic")
