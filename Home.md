@@ -18,7 +18,7 @@ Welcome to the FTC-8673-Robotics-Team wiki!
 ***
 
 * Match 4: Claw works for the first time with Blue Relic (2:20/2:53)
-* [![claw works blue relic](http://img.youtube.com/vi/NNDBJA5so7A/0.jpg)](https://youtu.be/NNDBJA5so7A?t=2:20 "claw works blue relic")
+* [![claw works blue relic](http://img.youtube.com/vi/NNDBJA5so7A/0.jpg)](https://youtu.be/NNDBJA5so7A?t=50 "claw works blue relic")
 
 
 
