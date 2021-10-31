@@ -15,7 +15,7 @@ https://youtu.be/NNDBJA5so7A
 [![claw works blue relic](http://img.youtube.com/vi/NNDBJA5so7A/0.jpg)](https://youtu.be/NNDBJA5so7A"claw works blue relic")
 
 
-[![claw server broke force to remove claw blue relic](http://img.youtube.com/vi/NNDBJA5so7A/0.jpg)](https://youtu.be/NNDBJA5so7A "claw server broke force to remove claw blue relic")
+[![claw server broke force to remove claw blue relic](http://img.youtube.com/vi/T47nNA98K0I/0.jpg)](https://youtu.be/T47nNA98K0I"claw server broke force to remove claw blue relic")
 
 
 [![claw drop red relic](http://img.youtube.com/vi/pPv4WI-WRnA/0.jpg)](https://youtu.be/pPv4WI-WRnA "claw drop red relic")
