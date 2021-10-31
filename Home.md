@@ -13,7 +13,7 @@ Welcome to the FTC-8673-Robotics-Team wiki!
 * [![claw falls off robot blue relic](http://img.youtube.com/vi/KnFn5b19-K4/0.jpg)](https://youtu.be/KnFn5b19-K4 "claw falls off robot blue relic")
 
 * Match 3: Robot Drops the Red Relic
-* [![claw drop red relic](http://img.youtube.com/vi/pPv4WI-WRnA/0.jpg)](https://youtu.be/pPv4WI-WRnA "claw drop red relic")
+* [![claw drop red relic](http://img.youtube.com/vi/pPv4WI-WRnA/0.jpg)](https://youtu.be/pPv4WI-WRnA?t=191 "claw drop red relic")
 
 ***
 
